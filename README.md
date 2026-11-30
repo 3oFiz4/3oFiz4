@@ -3,8 +3,8 @@
 <div style="display: flex;justify-items:center; align-items:center">
   <img width="888" height="200" alt="Banner_GH" src="https://github.com/user-attachments/assets/0bbc2687-45fb-430e-9591-244dbe7c23cc" />
   
-  [![GitHub Streak](https://streak-stats.demolab.com?user=3ofiz4&theme=highcontrast&hide_border=true&border_radius=0&fire=EB0000&ring=EB0000&currStreakLabel=EB0000)](https://git.io/streak-stats)<br>
-  
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=3ofiz4&theme=dark&hide_border=true&border_radius=0&background=000000&ring=EB0000&fire=FF0000&currStreakLabel=EB0000&sideLabels=FFFFFF)](https://git.io/streak-stats)
+
   ![3oFiz4GitHub stats](https://github-stats-extended.vercel.app/api?username=3oFiz4&show_icons=true&bg_color=000&border_color=000&text_color=fff&title_color=fff&icon_color=000&ring_color=f00)
   <br>
   
