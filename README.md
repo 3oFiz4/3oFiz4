@@ -1,7 +1,8 @@
 
 
 <div style="display: flex;justify-items:center; align-items:center">
-  <img width="888" height="200" alt="Banner_GH" src="https://github.com/user-attachments/assets/0bbc2687-45fb-430e-9591-244dbe7c23cc" />
+  <img width="888" height="200" alt="Banner_GH" src="https://github.com/user-attachments/assets/112cac86-0250-45ad-ab7f-a103d29716ea" />
+
   
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=3ofiz4&theme=dark&hide_border=true&border_radius=0&background=000000&ring=EB0000&fire=FF0000&currStreakLabel=EB0000&sideLabels=FFFFFF)](https://git.io/streak-stats)
 
