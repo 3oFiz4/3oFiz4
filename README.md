@@ -1,8 +1,6 @@
 
 
 <div style="display: flex;justify-items:center; align-items:center">
-  <img width="888" height="200" alt="Banner_GH" src="https://github.com/user-attachments/assets/112cac86-0250-45ad-ab7f-a103d29716ea" />
-
   
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=3ofiz4&theme=dark&hide_border=true&border_radius=0&background=000000&ring=EB0000&fire=FF0000&currStreakLabel=EB0000&sideLabels=FFFFFF)](https://git.io/streak-stats)
 
@@ -14,7 +12,7 @@
   [![Monkeytype Stats](https://monkeytype-readme-stats.vercel.app/api/monkeytype?username=3ofiz4&bg_color=000000&title_color=ff0000&text_color=ffffff&icon_color=ff0000&font=monospace&ring_color=ff0000)](https://github.com/francisdav1d/monkeytype-readme-stats)
 
   <!-- flexing purpose lmao -->
-  ---
+  
   # GitRanks 
   [+] https://gitranks.com/profile/3oFiz4<br><br>
   [![3oFiz4 on GitRanks: Rank Expert](https://gitranks.com/badge/user/3oFiz4/tier.svg?by=followers&scheme=custom&left=%23000000&right=%23ff0000&label=Rank&logo=0)](https://gitranks.com/profile/3oFiz4)
@@ -28,7 +26,7 @@
 
 </div>
 <!-- this bio felt useless -->
----
+
 
 # Top Starred Repository
 
@@ -105,11 +103,7 @@
 <a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40"/></a>
 <a href="https://www.mathworks.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="40" height="40"/></a>
 <a href="https://www.photoshop.com/en" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="40" height="40"/></a>
-
-# Tools (Terminal)
-<!-- I intentionally add these :3, incase dotfiles can save my stuff -->
-nvim (main IDE/notepad), yazi (file explorer), neofetch, fzf, rg, fd, zoxide, eza, gh (like git but remote), git (local version controller), npm, node, uv, python, pip, pipx, scoop, winget, cargo, chocolatey, bob (version manager), bun, hermes, agy, 9router, aider, mpv, ytm, jq, yq, 7zip, bat, dc (check DiscordCLI), ffmpeg, krita (for drawing), mouzi, rtk, topgrade, xampp, dotnet, wezterm (main terminal) 
-
+ 
 ---
 
 <!-- GITCOMMENT:START -->
