@@ -27,25 +27,7 @@
   
 
 </div>
-
-
-
----
-
-Hello, I am 3ofiz4! I mostly known as Jordan, Yor (if we're very close), or 0xwszqa. I am a 18 years old extremely curious developer with a hobby in finding exploitation in any platform, or to simply to make life much more convenient. I am a gray-hat developer and bug hunter, and also a Full-Stack Web Developer and a Data Scientist. I am not a really formal person, except when in professional setting. If you're also a teenager, have same hobby like I do, lets be fwen and hit me up on Discord (@erielofgod), I am ENFP if that matters hehehe.
-
-I have intense ambition in Philosophy, Psychology, Neuroscience, Programming, Mathematics, Engineering, and Biology.
-
-I already made some exploits such as Roblox executor, Github Account Hijacker, Roblox Account Hijacker, and a lot more exploit... some of them are private tho  
-
-My exploit journey starts when I initially playing Counter-Strike when I was 13 years old, where I found an app called Cheat Engine, where I realized any game parts could be modified directly by modifying a specific memory address. From this, I started to learn my first programming language Lua, Python, JS, Rust, and then Assembly. My interest Data Science rises, when I realized everything I see, touch, experience, all just probabilistic model. My interest in web dev rises, simply for my love for creativity, arts, and design, and realized same stuff could happen in the screen.
-
-~~Turns out I realized that I am somewhat a menace to corporate platforms! And I am happy about it!~~
-
-Although beside that, I also love making UI and UX design. Most of my designs are minimalist, futuristic centered with monolithic black-white color pallete candidate. Apparently, I don't like colors.
-
-**Life goals (most priority -> less priority): Contribute to human consciousness research, created at least 3 engineering stuff that contributes humanity especially on neuroscience field, invent a new concept within mathematics field, be a monk/hermit in some high mountain** _(this does not include github contributions tho lol)_
-
+<!-- this bio felt useless -->
 ---
 
 # Top Starred Repository
